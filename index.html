@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Dashboard</title>
+    <!-- Preload critical resources for faster initial render -->
+    <link rel="preload" href="css/styles.css" as="style">
+    <link rel="preload" href="js/app.js" as="script">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Greeting Display Section -->
+    <section id="greeting-section" class="dashboard-section">
+        <div id="greeting-display" class="greeting-display">
+            <h1 id="greeting-message" class="greeting-message"></h1>
+            <div id="time-display" class="time-display"></div>
+            <div id="date-display" class="date-display"></div>
+        </div>
+    </section>
+
+    <!-- Timers Section -->
+    <section id="timers-section" class="dashboard-section">
+        <div class="timers-container">
+            <!-- Focus Timer -->
+            <div id="focus-timer-container" class="timer-container">
+                <h2 class="timer-title">Focus Timer</h2>
+                <div id="focus-timer-display" class="timer-display">25:00</div>
+                <div class="timer-controls">
+                    <button id="focus-start-btn" class="btn btn-start">Start</button>
+                    <button id="focus-stop-btn" class="btn btn-stop">Stop</button>
+                    <button id="focus-reset-btn" class="btn btn-reset">Reset</button>
+                </div>
+            </div>
+
+            <!-- Break Timer -->
+            <div id="break-timer-container" class="timer-container">
+                <h2 class="timer-title">Break Timer</h2>
+                <div id="break-timer-display" class="timer-display">05:00</div>
+                <div class="timer-controls">
+                    <button id="break-start-btn" class="btn btn-start">Start</button>
+                    <button id="break-stop-btn" class="btn btn-stop">Stop</button>
+                    <button id="break-reset-btn" class="btn btn-reset">Reset</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- To-Do List Section -->
+    <section id="todo-section" class="dashboard-section">
+        <h2 class="section-title">To-Do List</h2>
+        <div class="todo-input-container">
+            <input 
+                type="text" 
+                id="todo-input" 
+                class="todo-input" 
+                placeholder="Enter a new task..."
+                aria-label="New task input"
+            >
+            <button id="todo-add-btn" class="btn btn-add">Add Task</button>
+        </div>
+        <div id="todo-error-message" class="error-message" role="alert"></div>
+        <ul id="todo-list" class="todo-list"></ul>
+    </section>
+
+    <!-- Quick Links Section -->
+    <section id="quick-links-section" class="dashboard-section">
+        <h2 class="section-title">Quick Links</h2>
+        <div class="quick-links-input-container">
+            <input 
+                type="text" 
+                id="link-name-input" 
+                class="link-input" 
+                placeholder="Link name..."
+                aria-label="Link name input"
+            >
+            <input 
+                type="url" 
+                id="link-url-input" 
+                class="link-input" 
+                placeholder="URL (https://...)..."
+                aria-label="Link URL input"
+            >
+            <button id="link-add-btn" class="btn btn-add">Add Link</button>
+        </div>
+        <div id="link-error-message" class="error-message" role="alert"></div>
+        <div id="quick-links-container" class="quick-links-container"></div>
+    </section>
+
+    <!-- Theme Toggle Section -->
+    <section id="theme-section" class="dashboard-section">
+        <button id="theme-toggle-btn" class="btn btn-theme-toggle" aria-label="Toggle theme">
+            <span id="theme-toggle-text">Switch to Dark Mode</span>
+        </button>
+    </section>
+
+    <script src="js/app.js" defer></script>
+</body>
+</html>
